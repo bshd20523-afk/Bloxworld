@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Test</title></head>
+<body style="background:#fff;color:#000;font:24px sans-serif;padding:20px">
+<p>1. La página abre / Page loads: SI</p>
+<p id="js">2. JavaScript: NO</p>
+<p id="gl"></p>
+<script>
+document.getElementById('js').innerHTML='2. JavaScript: SI';
+var r='NO';
+try{var c=document.createElement('canvas');if(c.getContext('webgl')||c.getContext('experimental-webgl'))r='SI'}catch(e){r='NO ('+e.message+')'}
+document.getElementById('gl').innerHTML='3. Graficos 3D (WebGL): '+r;
+</script>
+</body></html>
